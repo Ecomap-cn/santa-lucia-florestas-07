@@ -1,0 +1,1 @@
+var json_matricula_dot_14 = {"type":"FeatureCollection","name":"matricula_dot_14","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1","Matricula":"12.512"},"geometry":{"type":"Point","coordinates":[-50.983552101697718,-27.588090682020692]}}]}
