@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Fazenda dos Laurindos – Tabela de Uso do Solo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    :root{--border:#3f3f3f;--head:#f1f3f2;--green:#1aa84b;}
+    body{margin:0;padding:20px;font-family:Arial,Helvetica,sans-serif;background:#fff;color:#111;}
+    .header{display:flex;flex-direction:column;align-items:center;gap:10px;margin-bottom:20px;}
+    .header img{max-height:70px;width:auto;}
+    .title{font-size:22px;font-weight:800;text-align:center;border-bottom:2px solid #000;padding-bottom:8px;width:100%;}
+    .subtitle{font-size:15px;font-weight:700;text-align:center;color:#333;margin-top:-4px;}
+    .table-wrapper{width:100%;overflow-x:auto;margin:18px 0 28px;-webkit-overflow-scrolling:touch;}
+    table{width:100%;border-collapse:collapse;table-layout:auto;font-size:15px;min-width:520px;}
+    th,td{border:1px solid var(--border);padding:8px 10px;vertical-align:middle;}
+    th{background:var(--head);font-weight:800;text-align:center;}
+    .section-title th{background:#111;color:#fff;text-align:left;font-size:16px;letter-spacing:.2px;}
+    td.desc{text-align:left;font-weight:700;}
+    td.num{text-align:right;font-weight:600;white-space:nowrap;}
+    td.center{text-align:center;}
+    .total-row td{font-weight:800;background:#f3f6f3;}
+    .grand-total td{background:var(--green);color:#fff;font-weight:900;}
+    @media(max-width:768px){body{padding:12px}.title{font-size:20px}.subtitle{font-size:14px}.header img{max-height:60px}table{font-size:14px;min-width:520px}th,td{padding:7px 8px}}
+    .view-buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;}
+    .view-buttons button{font:inherit;font-weight:700;cursor:pointer;border:1px solid #1c6035;border-radius:6px;padding:9px 14px;color:#1c6035;background:#fff;}
+    .view-buttons button[aria-pressed="true"]{color:#fff;background:#1c6035;}
+    .note{font-size:14px;line-height:1.5;margin:-16px 0 22px;}
+    .technical-notes{max-width:1000px;margin:20px auto 32px;font-size:15px;line-height:1.6;}
+    .technical-notes h2{font-size:17px;color:#1c6035;margin-top:24px;}
+    .talhoes-table{max-width:560px;min-width:0;margin:auto;}
+  </style>
+</head>
+<body>
+  <div class="header">
+    <img src="images/logo-site-final-2.png" alt="Santa Lúcia Madeiras">
+    <div class="title">Tabela de Uso do Solo – Áreas</div>
+    <div class="subtitle">Fazenda dos Laurindos</div>
+  </div>
+
+  <div class="view-buttons" role="group" aria-label="Visualização das áreas">
+    <button type="button" aria-controls="resumo" aria-pressed="true">Resumo de Áreas por Matrícula</button>
+    <button type="button" aria-controls="talhoes" aria-pressed="false">Tabela de Área dos Talhões</button>
+  </div>
+
+  <section id="resumo" aria-label="Resumo de Áreas por Matrícula">
+    <div class="table-wrapper"><table>
+      <thead>
+        <tr class="section-title"><th colspan="5">USO DO SOLO</th></tr>
+        <tr><th rowspan="2" scope="col">Uso do Solo</th><th colspan="2" scope="colgroup">Área por matrícula (ha)</th><th rowspan="2" scope="col">Total (ha)</th><th rowspan="2" scope="col">%</th></tr>
+        <tr><th scope="col">15.346 / 15.347 / 15.366</th><th scope="col">17.041</th></tr>
+      </thead>
+      <tbody>
+        <tr class="total-row"><td class="desc">Matrícula</td><td class="num">67,253</td><td class="num">14,373</td><td class="num">81,626</td><td class="num"></td></tr>
+        <tr><td class="desc">Pinus 2021</td><td class="num">40,597</td><td class="num">—</td><td class="num">40,597</td><td class="num">49,7%</td></tr>
+        <tr><td class="desc">Pinus 2024</td><td class="num">—</td><td class="num">8,037</td><td class="num">8,037</td><td class="num">9,8%</td></tr>
+        <tr><td class="desc">Sem Pinus</td><td class="num">1,078</td><td class="num">—</td><td class="num">1,078</td><td class="num">1,3%</td></tr>
+        <tr><td class="desc">Estrada</td><td class="num">1,639</td><td class="num">0,208</td><td class="num">1,847</td><td class="num">2,3%</td></tr>
+        <tr><td class="desc">Área de Compensação (AIA Aparecidinha)</td><td class="num">8,314</td><td class="num">—</td><td class="num">8,314</td><td class="num">10,2%</td></tr>
+        <tr><td class="desc">Benfeitoria</td><td class="num">0,283</td><td class="num">—</td><td class="num">0,283</td><td class="num">0,3%</td></tr>
+        <tr><td class="desc">Faixa de Servidão</td><td class="num">4,489</td><td class="num">—</td><td class="num">4,489</td><td class="num">5,5%</td></tr>
+        <tr><td class="desc">Vegetação</td><td class="num">6,704</td><td class="num">6,128</td><td class="num">12,832</td><td class="num">15,7%</td></tr>
+        <tr><td class="desc">APP Consolidado</td><td class="num">4,150</td><td class="num">—</td><td class="num">4,150</td><td class="num">5,1%</td></tr>
+        <tr class="grand-total"><td class="desc">TOTAL</td><td class="num">67,254</td><td class="num">14,373</td><td class="num">81,627</td><td class="num">100,0%</td></tr>
+      </tbody>
+    </table></div>
+    <div class="table-wrapper"><table>
+      <thead>
+        <tr class="section-title"><th colspan="5">PROJETO DE PLANTIO</th></tr>
+        <tr><th rowspan="2" scope="col">Projeto de Plantio</th><th colspan="2" scope="colgroup">Área por matrícula (ha)</th><th rowspan="2" scope="col">Total (ha)</th><th rowspan="2" scope="col">%</th></tr>
+        <tr><th scope="col">15.346 / 15.347 / 15.366</th><th scope="col">17.041</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="desc">Pinus 2021</td><td class="num">40,597</td><td class="num">—</td><td class="num">40,597</td><td class="num">49,7%</td></tr>
+        <tr><td class="desc">Pinus 2024</td><td class="num">—</td><td class="num">8,037</td><td class="num">8,037</td><td class="num">9,8%</td></tr>
+        <tr><td class="desc">Pinus em APP</td><td class="num">1,083</td><td class="num">—</td><td class="num">1,083</td><td class="num">1,3%</td></tr>
+        <tr class="grand-total"><td class="desc">TOTAL</td><td class="num">41,680</td><td class="num">8,037</td><td class="num">49,717</td><td class="num">60,9%</td></tr>
+        <tr class="total-row"><td class="desc">GRAU DE UTILIZAÇÃO</td><td class="num">62,0%</td><td class="num">55,9%</td><td class="num">60,9%</td><td class="num"></td></tr>
+      </tbody>
+    </table></div>
+    <div class="technical-notes">
+      <h2>Faixas de servidão</h2>
+      <p>O Webmap EPE identifica a linha de transmissão que cruza o setor oeste da fazenda como LT 525 kV Abdon Batista – Campos Novos, circuito C2, em operação desde 2022. Nos documentos consultados da fazenda, não foi identificada averbação para a faixa correspondente. A largura apresentada no mapa foi estimada para fins de mapeamento com base no porte da linha. <a href="https://gisepeprd2.epe.gov.br/WebMapEPE/" target="_blank" rel="noopener">Webmap EPE</a></p>
+      <h2>Compensação ambiental</h2>
+      <p>A Fazenda dos Laurindos possui uma área de 8,314 ha vinculada ao projeto de compensação da AIA da Fazenda Aparecidinha. O número do processo será acrescentado quando estiver disponível.</p>
+    </div>
+  </section>
+  <section id="talhoes" aria-label="Tabela de Área dos Talhões" hidden>
+    <div class="table-wrapper">
+      <table class="talhoes-table">
+        <thead>
+          <tr class="section-title"><th colspan="2">ÁREA DOS TALHÕES</th></tr>
+          <tr><th scope="col">ID_TALHAO</th><th scope="col">Área (ha)</th></tr>
+        </thead>
+        <tbody>
+        <tr><td class="desc">DL_T001</td><td class="num">4,160</td></tr>
+        <tr><td class="desc">DL_T002</td><td class="num">12,977</td></tr>
+        <tr><td class="desc">DL_T003</td><td class="num">7,196</td></tr>
+        <tr><td class="desc">DL_T004</td><td class="num">2,650</td></tr>
+        <tr><td class="desc">DL_T005</td><td class="num">4,440</td></tr>
+        <tr><td class="desc">DL_T006</td><td class="num">1,781</td></tr>
+        <tr><td class="desc">DL_T007</td><td class="num">4,898</td></tr>
+        <tr><td class="desc">DL_T008</td><td class="num">2,463</td></tr>
+        <tr><td class="desc">DL_T009</td><td class="num">8,030</td></tr>
+        <tr class="grand-total"><td class="desc">TOTAL</td><td class="num">48,595</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="technical-notes">
+      <p>Os talhões somam 48,595 ha. As classes Pinus 2021 e Pinus 2024 do resumo por matrícula somam 48,634 ha, uma diferença de 0,039 ha entre as duas tabelas.</p>
+    </div>
+  </section>
+
+  <script>
+    const buttons = document.querySelectorAll('.view-buttons button');
+    buttons.forEach(button => {
+      button.addEventListener('click', () => {
+        buttons.forEach(view => {
+          const active = view === button;
+          view.setAttribute('aria-pressed', String(active));
+          document.getElementById(view.getAttribute('aria-controls')).hidden = !active;
+        });
+      });
+    });
+  </script>
+</body>
+</html>
