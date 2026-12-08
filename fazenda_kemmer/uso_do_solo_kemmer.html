@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Fazenda Kemmer – Tabela de Uso do Solo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    :root{--border:#3f3f3f;--head:#f1f3f2;--green:#1aa84b;}
+    body{margin:0;padding:20px;font-family:Arial,Helvetica,sans-serif;background:#fff;color:#111;}
+    .header{display:flex;flex-direction:column;align-items:center;gap:10px;margin-bottom:20px;}
+    .header img{max-height:70px;width:auto;}
+    .title{font-size:22px;font-weight:800;text-align:center;border-bottom:2px solid #000;padding-bottom:8px;width:100%;}
+    .subtitle{font-size:15px;font-weight:700;text-align:center;color:#333;margin-top:-4px;}
+    .table-wrapper{width:100%;overflow-x:auto;margin:18px 0 28px;-webkit-overflow-scrolling:touch;}
+    table{width:100%;border-collapse:collapse;table-layout:auto;font-size:15px;min-width:520px;}
+    th,td{border:1px solid var(--border);padding:8px 10px;vertical-align:middle;}
+    th{background:var(--head);font-weight:800;text-align:center;}
+    .section-title th{background:#111;color:#fff;text-align:left;font-size:16px;letter-spacing:.2px;}
+    td.desc{text-align:left;font-weight:700;}
+    td.num{text-align:right;font-weight:600;white-space:nowrap;}
+    td.center{text-align:center;}
+    .total-row td{font-weight:800;background:#f3f6f3;}
+    .grand-total td{background:var(--green);color:#fff;font-weight:900;}
+    @media(max-width:768px){body{padding:12px}.title{font-size:20px}.subtitle{font-size:14px}.header img{max-height:60px}table{font-size:14px;min-width:520px}th,td{padding:7px 8px}}
+    .view-buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;}
+    .view-buttons button{font:inherit;font-weight:700;cursor:pointer;border:1px solid #1c6035;border-radius:6px;padding:9px 14px;color:#1c6035;background:#fff;}
+    .view-buttons button[aria-pressed="true"]{color:#fff;background:#1c6035;}
+    .talhoes-table{max-width:560px;min-width:0;margin:auto;}
+  </style>
+</head>
+<body>
+  <div class="header">
+    <img src="images/logo-site-final-2.png" alt="Santa Lúcia Madeiras">
+    <div class="title">Tabela de Uso do Solo – Áreas</div>
+    <div class="subtitle">Fazenda Kemmer</div>
+  </div>
+
+  <div class="view-buttons" role="group" aria-label="Visualização das áreas">
+    <button type="button" aria-controls="resumo" aria-pressed="true">Resumo de Áreas por Matrícula</button>
+    <button type="button" aria-controls="talhoes" aria-pressed="false">Tabela de Área dos Talhões</button>
+  </div>
+
+  <section id="resumo" aria-label="Resumo de Áreas por Matrícula">
+    <div class="table-wrapper"><table>
+      <thead>
+        <tr class="section-title"><th colspan="5">USO DO SOLO</th></tr>
+        <tr><th rowspan="2" scope="col">Uso do Solo</th><th colspan="2" scope="colgroup">Matrículas (ha)</th><th rowspan="2" scope="col">Total (ha)</th><th rowspan="2" scope="col">%</th></tr>
+        <tr><th scope="col">42.917</th><th scope="col">42.918</th></tr>
+      </thead>
+      <tbody>
+        <tr class="total-row"><td class="desc">Matrícula</td><td class="num">25,967</td><td class="num">95,803</td><td class="num">121,770</td><td class="num"></td></tr>
+        <tr><td class="desc">Pinus 2025</td><td class="num">14,426</td><td class="num">61,489</td><td class="num">75,915</td><td class="num">62,3%</td></tr>
+        <tr><td class="desc">Estradas</td><td class="num">0,980</td><td class="num">2,440</td><td class="num">3,420</td><td class="num">2,8%</td></tr>
+        <tr><td class="desc">Afloramento Rochoso</td><td class="num">–</td><td class="num">0,254</td><td class="num">0,254</td><td class="num">0,2%</td></tr>
+        <tr><td class="desc">Leiras</td><td class="num">–</td><td class="num">0,761</td><td class="num">0,761</td><td class="num">0,6%</td></tr>
+        <tr><td class="desc">Vegetação</td><td class="num">8,093</td><td class="num">18,543</td><td class="num">26,636</td><td class="num">21,9%</td></tr>
+        <tr><td class="desc">Massa D’Água</td><td class="num">–</td><td class="num">0,442</td><td class="num">0,442</td><td class="num">0,4%</td></tr>
+        <tr><td class="desc">Banhado</td><td class="num">0,784</td><td class="num">0,475</td><td class="num">1,259</td><td class="num">1,0%</td></tr>
+        <tr><td class="desc">APP Consolidado</td><td class="num">1,683</td><td class="num">11,398</td><td class="num">13,081</td><td class="num">10,7%</td></tr>
+        <tr class="grand-total"><td class="desc">TOTAL</td><td class="num">25,966</td><td class="num">95,802</td><td class="num">121,768</td><td class="num">100,0%</td></tr>
+      </tbody>
+    </table></div>
+    <div class="table-wrapper"><table>
+      <thead>
+        <tr class="section-title"><th colspan="5">PROJETO DE PLANTIO</th></tr>
+        <tr><th rowspan="2" scope="col">Projeto de Plantio</th><th colspan="2" scope="colgroup">Matrículas (ha)</th><th rowspan="2" scope="col">Total (ha)</th><th rowspan="2" scope="col">%</th></tr>
+        <tr><th scope="col">42.917</th><th scope="col">42.918</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="desc">Pinus 2025</td><td class="num">14,426</td><td class="num">61,489</td><td class="num">75,915</td><td class="num">62,3%</td></tr>
+        <tr><td class="desc">Pinus em APP</td><td class="num">0,021</td><td class="num">0,862</td><td class="num">0,883</td><td class="num">0,7%</td></tr>
+        <tr class="grand-total"><td class="desc">TOTAL</td><td class="num">14,447</td><td class="num">62,351</td><td class="num">76,798</td><td class="num">63,1%</td></tr>
+        <tr class="total-row"><td class="desc">GRAU DE UTILIZAÇÃO</td><td class="num">55,6%</td><td class="num">65,1%</td><td class="num">63,1%</td><td class="num"></td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <section id="talhoes" aria-label="Tabela de Área dos Talhões" hidden>
+    <div class="table-wrapper">
+      <table class="talhoes-table">
+        <thead>
+          <tr class="section-title"><th colspan="2">ÁREA DOS TALHÕES</th></tr>
+          <tr><th scope="col">ID_TALHAO</th><th scope="col">Área (ha)</th></tr>
+        </thead>
+        <tbody>
+        <tr><td class="desc">KM_T001</td><td class="num">8,979</td></tr>
+        <tr><td class="desc">KM_T002</td><td class="num">27,013</td></tr>
+        <tr><td class="desc">KM_T003</td><td class="num">9,764</td></tr>
+        <tr><td class="desc">KM_T004</td><td class="num">14,337</td></tr>
+        <tr><td class="desc">KM_T005</td><td class="num">5,884</td></tr>
+        <tr><td class="desc">KM_T006</td><td class="num">7,469</td></tr>
+        <tr><td class="desc">KM_T007</td><td class="num">2,410</td></tr>
+        <tr class="grand-total"><td class="desc">TOTAL</td><td class="num">75,856</td></tr>
+      </tbody>
+      </table>
+    </div>
+  </section>
+
+  <script>
+    const buttons = document.querySelectorAll('.view-buttons button');
+    buttons.forEach(button => {
+      button.addEventListener('click', () => {
+        buttons.forEach(view => {
+          const active = view === button;
+          view.setAttribute('aria-pressed', String(active));
+          document.getElementById(view.getAttribute('aria-controls')).hidden = !active;
+        });
+      });
+    });
+  </script>
+</body>
+</html>
